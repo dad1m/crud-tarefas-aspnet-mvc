@@ -25,11 +25,14 @@ familiaridade e já desenvolvi projetos outrora.
 - Views: interface com o usuário (Razor)
 
 ## Como executar o projeto
-1. Abrir a solução no Visual Studio
-2. Restaurar os pacotes NuGet
-3. Executar o projeto via IIS Express
-4. A aplicação abrirá diretamente na tela de listagem de tarefas
+1. Clone o repositório
+2. Abra a solução no Visual Studio
+3. Restaure pacotes NuGet
+4. Abra o Package Manager Console
+5. Rode `Update-Database`
+6. Rode o projeto
 
 ## Observações
 O projeto utiliza Entity Framework com migrations habilitadas
 para criação automática do banco de dados.
+
