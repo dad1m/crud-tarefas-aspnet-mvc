@@ -1,0 +1,50 @@
+﻿@model CrudTarefas.Models.Tarefa
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Detalhes</h2>
+
+<div>
+    
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.Nome)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Nome)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Custo)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Custo)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.DataLimite)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.DataLimite)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.OrdemApresentacao)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.OrdemApresentacao)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Editar", "Edit", new { id = Model.Id }) |
+    @Html.ActionLink("Voltar para lista", "Index")
+</p>
